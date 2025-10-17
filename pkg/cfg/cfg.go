@@ -66,6 +66,7 @@ type IDPAccount struct {
 	DownloadBrowser       bool   `ini:"download_browser_driver"`      // used by browser
 	BrowserDriverDir      string `ini:"browser_driver_dir,omitempty"` // used by browser; hide from user if not set
 	Headless              bool   `ini:"headless"`                     // used by browser
+	SkipPrompt            bool   `ini:"skip_prompt"`                  // skip prompting for login parameters
 	Prompter              string `ini:"prompter"`
 	KCAuthErrorMessage    string `ini:"kc_auth_error_message,omitempty"` // used by KeyCloak; hide from user if not set
 	KCAuthErrorElement    string `ini:"kc_auth_error_element,omitempty"` // used by KeyCloak; hide from user if not set

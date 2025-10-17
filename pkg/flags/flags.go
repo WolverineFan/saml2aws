@@ -146,6 +146,9 @@ func ApplyFlagOverrides(commonFlags *CommonFlags, account *cfg.IDPAccount) {
 	if commonFlags.DisableSessions {
 		account.DisableSessions = commonFlags.DisableSessions
 	}
+	if commonFlags.SkipPrompt {
+		account.SkipPrompt = commonFlags.SkipPrompt
+	}
 	if commonFlags.Prompter != "" {
 		account.Prompter = commonFlags.Prompter
 	}
